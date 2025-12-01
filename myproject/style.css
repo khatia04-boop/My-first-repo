@@ -1,0 +1,124 @@
+body{
+  margin: 0;
+  font-family: 'anton', sans-serif;
+}
+.wrepper{
+  max-width: 595px;   
+  margin: 20px auto;    
+  padding: 0 24px 40px; 
+}
+.head{
+  padding-bottom: 16px;
+  border-bottom: 0.5px solid #9f9f9f;
+}
+.line {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-left: 40px;
+}
+.profile{
+  border: 0.5px solid #9f9f9f;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  overflow: hidden;
+   display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile img{
+  border: 6px solid white;
+  border-radius: 100%;
+  width: 90%;
+  height: 90%;
+  object-fit: cover;
+  
+}
+.kh{
+  display: flex;
+  flex-direction: column;
+  line-height: 0; 
+  padding: 20px;
+
+}
+.kh span{
+  font-family: 'anton', sans-serif;
+  font-size: 40px;
+  line-height: 1;}
+.name{
+  background: linear-gradient(90deg,rgb(220, 195, 252), rgb(145, 197, 252));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.block{
+  background: #000000;
+  width: 10px;
+  height: 80px;
+}
+.pro{
+  background: linear-gradient(90deg,rgb(250, 114, 152), rgb(254, 222, 67));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.text{
+  display: flex;
+  align-items: center;
+}
+.sidebar{
+  display:flex;
+  flex-direction: column;
+  width: 227px;
+  margin-left: 40px;
+  border-right: 0.5px solid #9f9f9f;
+  
+}
+.sidebar h1{
+  border-bottom: 0.5px solid #9f9f9f;
+  width: 150px;
+  padding-bottom: 4px;
+  font-size: 20px;
+}
+
+
+.info-row{
+  padding: 8px 0 10px 0;
+  border-bottom: 0.2px solid #9f9f9f;
+  width: 150px;
+}
+.info-row-no-borden{
+  padding: 8px 0 10px 0;
+  width: 150px;
+}
+.index{
+  font-family: 'Montserrat' , sans-serif;
+  font-size: 10px;
+  font-weight: bold;
+  color: black;
+}
+.value{
+  font-family: 'Montserrat' , sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  color: black;
+}
+.index, .value {
+  display: block;
+}
+.linefg,.lineai,.lineaf,.lineht{
+  margin-top: 4px;
+  height: 8px;
+  background: linear-gradient(90deg,rgba(132, 250, 177, 1), rgba(143, 212, 243, 1));
+  -webkit-background-clip:border-box;
+  -webkit-text-fill-color: transparent;
+  border-radius: 999px;
+  overflow: hidden; 
+}
+.linefg{  width: 100%;}
+.lineai{  width: 80%;}
+.lineaf{  width: 70%;}
+.lineht{  width: 100%;}
+.photo{ margin-top: 30px;}
+
+
