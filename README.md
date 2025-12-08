@@ -1,2 +1,2 @@
 # My-first-repo
-there is my CV
+there are my homeworks
